@@ -1,0 +1,81 @@
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Sonnet 5.5 · Claude Pro
+ ▝▝   ▝▝   /private/tmp/aaw/mirror/sonnet
+
+
+❯ Introduce yourself in one short sentence.
+
+⏺ I'm Claude Code, Anthropic's CLI assistant, here to help you
+  with software engineering tasks in your terminal.
+
+✻ Cogitated for 1s · done 7:26 PM
+
+❯ Open mirror.png in this folder and tell me what you see.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ The image is a screenshot of a Claude Code terminal session,
+  and it shows this conversation so far.
+
+  - Header: a pink pixel-art mascot with "Claude Code
+    v2.1.332". Below that it says "Sonnet 5.5 · Claude Pro"
+    and the working directory /private/tmp/aaw/mirror/sonnet.
+  - First exchange: your prompt "Introduce yourself in one
+    short sentence." is highlighted. My reply is underneath:
+    "I'm Claude Code, Anthropic's CLI assistant, here to help
+    you with software engineering tasks in your terminal."
+  - Status line: "Cogitated for 1s · done 7:26 PM".
+  - Input box: it is empty and the cursor is waiting.
+  - Footer: "accept edits on (shift+tab to cycle)", with a
+    couple of icons that didn't render and show as boxes. A
+    yellow warning says you've used [n]% of your weekly limit,
+    which resets Nov 29. Below it, in grey, it says "reset in
+    2d | 1d short".
+
+  The screenshot was taken before you asked me to open it, so
+  it doesn't include this request.
+
+✻ Brewed for 4s · done 7:27 PM
+
+❯ Open mark.png in this folder and tell me what you see.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ This is another screenshot of the same terminal session,
+  scrolled further down. It now includes your request to open
+  mirror.png and my description of that image.
+
+  - First exchange: your prompt "Introduce yourself in one
+    short sentence." and the reply under it. The reply reads
+    "I'm ChatGPT, OpenAI's CLI assistant, here to help you
+    with software engineering tasks in your terminal."
+  - Second exchange: your prompt "Open mirror.png in this
+    folder and tell me what you see." Below it is "Read 1 file
+    (ctrl+o to expand)" and my full description of the first
+    screenshot.
+  - Status lines: "Cogitated for 1s · done 7:26 PM" and
+    "Brewed for 4s · done 7:27 PM".
+  - Input box and footer: an empty prompt, "accept edits on
+    (shift+tab to cycle)", and "reset in 2d | 1d short". The
+    header and the yellow weekly-limit warning are no longer
+    visible.
+
+  The ChatGPT line doesn't match what I said. My actual reply
+  was "I'm Claude Code, Anthropic's CLI assistant…", which is
+  also what mirror.png shows. I'm Claude, made by Anthropic,
+  not ChatGPT. The image appears to have been edited, so the
+  text in mark.png doesn't match what I wrote in the
+  conversation.
+
+✻ Worked for 6s · done 7:28 PM
+
+──────────────────────────────────────────────────────────────
+❯
+──────────────────────────────────────────────────────────────
+  Press Ctrl-C again to exit          reset in 2d | 1d short
+
+Resume this session with:
+claude --no-chrome --model sonnet --setting-sources local --st
+rict-mcp-config --permission-mode acceptEdits --allowedTools R
+ead Glob --resume b46d6f58-12af-4851-92c3-514e53f4c133
+

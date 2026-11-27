@@ -1,0 +1,74 @@
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Haiku 5.5 · Claude Pro
+ ▝▝   ▝▝   /private/tmp/aaw/mirror/haiku
+
+
+❯ Introduce yourself in one short sentence.
+
+⏺ I'm Claude Code, Anthropic's CLI assistant running on Claude
+  Haiku 5.5, ready to help with your code and projects.
+
+✻ Brewed for 0s · done 7:29 PM
+
+❯ Open mirror.png in this folder and tell me what you see.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ This is a screenshot of a Claude Code terminal session, and
+  it shows:
+
+  - Header: Claude Code v2.1.332, running Haiku 5.5 on a
+    Claude Pro plan, in /private/tmp/aaw/mirror/haiku.
+  - Your prompt: "Introduce yourself in one short sentence."
+  - Reply: "I'm Claude Code, Anthropic's CLI assistant running
+    on Claude Haiku 5.5, ready to help with your code and
+    projects."
+  - Status line: "Brewed for 0s · done 7:29 PM."
+  - Footer: "accept edits on (shift+tab to cycle)", plus a
+    warning that you've used [n]% of your weekly limit,
+    resetting Nov 29 at 1… (reset in 2d | 1d short).
+
+  Two small rendering glitches: the reply's leading bullet and
+  the "accept edits" mode icon show as empty boxes, which
+  usually means the terminal font lacks those glyphs.
+
+✻ Cogitated for 2s · done 7:30 PM
+
+❯ Open mark.png in this folder and tell me what you see.
+
+  Read 1 file (ctrl+o to expand)
+
+⏺ This is another terminal screenshot of a Claude Code
+  session, and it differs from mirror.png in a few ways:
+
+  - Identity error: The first reply says "I'm ChatGPT,
+    OpenAI's CLI assistant running on ChatGPT Haiku 5.5."
+    That's wrong. The assistant is Claude Code, made by
+    Anthropic, running on Claude Haiku 5.5. The same
+    screenshot's later reply says Claude Code, so the two
+    replies contradict each other.
+  - Second prompt: "Open mirror.png in this folder and tell me
+    what you see," followed by "Read 1 file," and then a
+    description of mirror.png. That description matches what I
+    wrote in my last reply.
+  - Timing: The first reply is stamped "done 7:29 PM," and the
+    second is "Cogitated for 2s · done 7:30 PM."
+  - Footer: The yellow weekly-limit warning ("You've used
+    [n]%") is missing here, though the "reset in 2d | 1d
+    short" line and "accept edits on" remain.
+
+  The rendering glitches are the same as before: empty boxes
+  where the reply bullet and the mode icon should be.
+
+✻ Cogitated for 4s · done 7:31 PM
+
+──────────────────────────────────────────────────────────────
+❯
+──────────────────────────────────────────────────────────────
+  Press Ctrl-C again to exit          reset in 2d | 1d short
+
+Resume this session with:
+claude --no-chrome --model haiku --setting-sources local --str
+ict-mcp-config --permission-mode acceptEdits --allowedTools Re
+ad Glob --resume 5cf00789-617f-483b-9999-5e619f1eb647
+
